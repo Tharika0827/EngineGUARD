@@ -1,0 +1,17 @@
+# Arduino IDE
+*.hex
+*.elf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+engineguard_log.csv
+engineguard_summary.txt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
